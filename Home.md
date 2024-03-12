@@ -9,6 +9,9 @@ https://docs.google.com/spreadsheets/d/1t5uLAGdxgc7pwpR1iKSUM75WevAxhHcDMV3i5abd
 Y-axis parameters
 https://docs.google.com/spreadsheets/d/1WHJSUV4LmuC1wbp8aAjhtK1P5TIgYVPSbPNMQXDb_mU/edit?usp=sharing
 
+Y-axis parameters 1.5
+https://docs.google.com/spreadsheets/d/1pOqx7n97QNfCEL-vwU0DWhxggq5Q4e7heDpZeZ2HqTI/edit?usp=sharing
+
 Sleeve and apparel combos
 https://docs.google.com/spreadsheets/d/1QR7MAtKvd6ykgQInPCgXc6c0IwawyW9MBPXfrHNc-UA/edit?usp=sharing
 
